@@ -11,6 +11,13 @@ because I wanted to learn static lib linking and Makefiles.
 
 (could just be a single header file)
 
+Usage
+-----
+```console
+make # build libarena_allocator.a
+cc -o main main.c -L<relative/path/to/libarena_allocator> -larena_allocator
+```
+
 Example
 -------
 [View example/main.c](example/main.c)
